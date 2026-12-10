@@ -1,0 +1,10 @@
+{
+  "display": {
+    "preset": "original-dmg",
+    "scale": 3
+  },
+  "audio": {
+    "volume": 100
+  },
+  "speed": 1
+}

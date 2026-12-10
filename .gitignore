@@ -1,0 +1,7 @@
+/build/
+/out/
+/.vs/
+/.vscode/
+*.sav
+*.sstate
+*.zip
